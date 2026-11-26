@@ -1,0 +1,1 @@
+Test du declenchement du pipeline Jenkins via Webhook GitHub.
